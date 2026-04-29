@@ -1,0 +1,31 @@
+2026-04-12 18:46:36 | IP: ::1 | User: admin | Query: SELECT COUNT(*) FROM product
+2026-04-12 18:46:36 | IP: ::1 | User: admin | Query: SELECT COUNT(*) FROM users
+2026-04-12 18:46:36 | IP: ::1 | User: admin | Query: SELECT COUNT(*) FROM orders
+2026-04-12 18:46:36 | IP: ::1 | User: admin | Query: SELECT SUM(total_amount) FROM orders WHERE status='Delivered'
+2026-04-12 18:46:47 | IP: ::1 | User: admin | Query: SELECT COUNT(*) FROM product
+2026-04-12 18:46:47 | IP: ::1 | User: admin | Query: SELECT COUNT(*) FROM users
+2026-04-12 18:46:47 | IP: ::1 | User: admin | Query: SELECT COUNT(*) FROM orders
+2026-04-12 18:46:47 | IP: ::1 | User: admin | Query: SELECT SUM(total_amount) FROM orders WHERE status='Delivered'
+2026-04-12 18:46:50 | IP: ::1 | User: admin | Query: SELECT * FROM product ORDER BY id DESC
+2026-04-12 18:46:54 | IP: ::1 | User: admin | Query: SELECT COUNT(*) FROM product
+2026-04-12 18:46:54 | IP: ::1 | User: admin | Query: SELECT COUNT(*) FROM users
+2026-04-12 18:46:54 | IP: ::1 | User: admin | Query: SELECT COUNT(*) FROM orders
+2026-04-12 18:46:54 | IP: ::1 | User: admin | Query: SELECT SUM(total_amount) FROM orders WHERE status='Delivered'
+2026-04-12 18:46:57 | IP: ::1 | User: admin | Query: SELECT * FROM users ORDER BY id
+2026-04-12 18:47:04 | IP: ::1 | User: admin | Query: SELECT o.*, u.email FROM orders o JOIN users u ON o.user_id = u.id ORDER BY o.id DESC
+2026-04-12 18:47:07 | IP: ::1 | User: admin | Query: SHOW TABLES
+2026-04-12 18:47:07 | IP: ::1 | User: admin | Query: SELECT COUNT(*) as cnt FROM `admin`
+2026-04-12 18:47:07 | IP: ::1 | User: admin | Query: SELECT COUNT(*) as cnt FROM `contact`
+2026-04-12 18:47:07 | IP: ::1 | User: admin | Query: SELECT COUNT(*) as cnt FROM `order_details`
+2026-04-12 18:47:07 | IP: ::1 | User: admin | Query: SELECT COUNT(*) as cnt FROM `orders`
+2026-04-12 18:47:07 | IP: ::1 | User: admin | Query: SELECT COUNT(*) as cnt FROM `product`
+2026-04-12 18:47:07 | IP: ::1 | User: admin | Query: SELECT COUNT(*) as cnt FROM `users`
+2026-04-12 18:47:07 | IP: ::1 | User: admin | Query: SHOW TABLES
+2026-04-12 18:47:07 | IP: ::1 | User: admin | Query: SHOW TABLES
+2026-04-12 18:47:07 | IP: ::1 | User: admin | Query: SHOW INDEX FROM `admin`
+2026-04-12 18:47:07 | IP: ::1 | User: admin | Query: SHOW INDEX FROM `contact`
+2026-04-12 18:47:07 | IP: ::1 | User: admin | Query: SHOW INDEX FROM `order_details`
+2026-04-12 18:47:07 | IP: ::1 | User: admin | Query: SHOW INDEX FROM `orders`
+2026-04-12 18:47:07 | IP: ::1 | User: admin | Query: SHOW INDEX FROM `product`
+2026-04-12 18:47:07 | IP: ::1 | User: admin | Query: SHOW INDEX FROM `users`
+2026-04-12 18:47:26 | IP: ::1 | User: admin | Query: SELECT * FROM product ORDER BY id DESC
